@@ -1,5 +1,4 @@
--- LucidUI floating layout | based on WindUI by Footagesus
--- Github: https://github.com/Footagesus
+-- LucidUI floating layout | based on IOS
 local a local aa,ab,ac,ad,ae,af,ag,ah,ai,aj,ak,am,an,ao,ap,aq,ar,as,at,au={[1]=function()local b,c,d=a(1)local e return(function(...)
 local BLUR=20
 local f={Windows={},Init=nil,Window=nil,Creator=nil,ScreenGui=nil,Version='3 Prototype',HUI=gethui and gethui()or game:GetService'CoreGui'or game.Players.LocalPlayer.PlayerGui}
