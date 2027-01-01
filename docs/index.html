@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LucidUI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<div class="app">
+  <aside class="side" id="side">
+    <div class="brand"><span class="orb"></span><div><b>LucidUI</b><small>Docs · v1.0</small></div></div>
+    <button class="searchbtn" id="openSearch">Search <kbd>Ctrl K</kbd></button>
+    <nav id="nav"></nav>
+  </aside>
+
+  <section class="main">
+    <header class="bar">
+      <button class="icon menu" id="menu" aria-label="Menu">☰</button>
+      <span class="crumb" id="crumb"></span>
+      <div class="themes" id="themes">
+        <button data-t="dark" aria-label="Dark" title="Dark"></button>
+        <button data-t="light" aria-label="Light" title="Light"></button>
+        <button data-t="emerald" aria-label="Emerald" title="Emerald"></button>
+      </div>
+    </header>
+    <div class="scroll" id="scroll"><article id="page"></article></div>
+  </section>
+</div>
+
+<div class="palette" id="palette" hidden>
+  <div class="box">
+    <input id="query" placeholder="Jump to…" autocomplete="off">
+    <ul id="results"></ul>
+  </div>
+</div>
+<div class="toasts" id="toasts"></div>
+<noscript><p style="padding:24px">Turn on JavaScript to read these docs.</p></noscript>
+<script src="script.js"></script>
+</body>
+</html>
