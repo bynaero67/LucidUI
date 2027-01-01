@@ -1,0 +1,24 @@
+{
+    "name": "LucidUI",
+    "tree": {
+        "$className": "DataModel",
+
+        "ReplicatedStorage": {
+            "LucidUI": {
+                "$path": "src"
+            }
+        },
+        "ServerScriptService": {
+            "Server": {
+                "$path": "server"
+            }
+        },
+        "StarterPlayer": {
+            "StarterPlayerScripts": {
+                "Client": {
+                    "$path": "client"
+                }
+            }
+        }
+    }
+}
